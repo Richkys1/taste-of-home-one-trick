@@ -44,6 +44,10 @@ def validate(text: str) -> None:
         raise ValueError("entry must name the dish")
     if "fry the paste in butter" not in text:
         raise ValueError("entry must name the one trick")
+    if "brick-red" not in text:
+        raise ValueError("entry must name the colour cue for the trick")
+    if "grilled cheese" not in text:
+        raise ValueError("entry must keep the grilled cheese beside the soup")
 
 
 def main() -> int:
